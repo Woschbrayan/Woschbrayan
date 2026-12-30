@@ -1,75 +1,41 @@
-<h1 align="center">Hi, I'm Brayan Wosch</h1>
+# Hi, I'm Brayan Wosch
 
-<p align="center">
-  <b>Software Developer • Founder @ Wosch Software</b><br>
-  Turning ideas into scalable digital solutions.
-</p>
+**Full Stack Software Engineer | Backend, SaaS & API Integrations**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Scalable%20Systems-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Automation-Workflows-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/WhatsApp-Meta%20API-black?style=for-the-badge" />
-</p>
+Based in Curitiba, Brazil · Open to international remote opportunities
 
----
+I build software for business operations, with a backend-oriented approach to full-stack development. My experience spans web and mobile applications, REST APIs, SaaS products, workflow automation, third-party integrations and AI-powered solutions.
 
-## About me
+## Engineering focus
 
-I build scalable systems, automations and digital solutions focused on performance, reliability and real business impact.
+| Area | Technologies and practices |
+| --- | --- |
+| Backend | PHP, Laravel, Node.js, TypeScript, REST APIs |
+| Frontend | React, JavaScript, TypeScript, Vue.js |
+| Mobile | React Native, Expo |
+| Data | MySQL, PostgreSQL, Redis, Prisma |
+| Integrations | Meta Graph API, WhatsApp Business Platform, AI APIs |
+| Delivery | Git, Docker, GitHub Actions, automated testing |
 
-My work goes beyond coding — I design and develop solutions that optimize operations, increase efficiency and generate results.
+I enjoy translating business requirements into maintainable software, working with modular architectures, authentication and authorization, asynchronous processing and reliable integrations.
 
----
+## Selected public projects
 
-## What I do
+| Project | What it demonstrates |
+| --- | --- |
+| [Wosch Software website](https://github.com/Woschbrayan/WoschSoftware_Site) | Responsive corporate website using HTML, CSS and JavaScript |
+| [First portfolio (Laravel)](https://github.com/Woschbrayan/FirstPortifolio) | Early Laravel project with Blade views, route organization and Vite |
+| [Tic-tac-toe](https://github.com/Woschbrayan/JogoDaVelha) | Small JavaScript exercise with state management, DOM interactions and game logic |
 
-- Build scalable backend systems and APIs  
-- Develop automation workflows and integrations  
-- Create solutions using WhatsApp (Official Meta API & custom integrations)  
-- Design high-performance architectures  
-- Turn ideas into real, production-ready products  
+These public repositories are a selection of my learning and web-development work. Commercial and proprietary projects are not represented by their source code here; I can discuss relevant engineering experience in interviews without disclosing confidential information.
 
----
+## Research & education
 
-## Solutions I provide
+- Software Engineering, UniBrasil Centro Universitário (2022–2026)
+- Co-author of [AI agents for microentrepreneurs using WhatsApp Business (Portuguese)](https://portaldeperiodicos.unibrasil.com.br/index.php/anaisevinci/article/view/7531), UniBrasil conference proceedings.
 
-- WhatsApp automation & messaging systems  
-- Integration with Meta Official API  
-- Conversational AI and intelligent chatbots  
-- Process automation and workflow optimization  
-- Data-driven systems and dashboards  
-- Custom API development and system integrations  
+## Connect
 
----
+[LinkedIn](https://www.linkedin.com/in/brayan-wosch-22533a231/) · [GitHub repositories](https://github.com/Woschbrayan?tab=repositories)
 
-## Technical focus
-
-- Scalable architectures  
-- Clean code & best practices  
-- High-performance systems  
-- Automation-first mindset  
-
----
-
-## Contact
-
-<p align="center">
-  <a href="mailto:brayanwosch@gmail.com">
-    <img src="https://img.shields.io/badge/Email-black?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/brayan-wosch-22533a231/">
-    <img src="https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://brayanwosch.com.br/">
-    <img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=aboutdotme&logoColor=white"/>
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5541998998431">
-    <img src="https://img.shields.io/badge/WhatsApp-black?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>"Technology is only valuable when it generates real results."</b>
-</p>
+Open to Full Stack, Backend and Integration Engineer opportunities.
