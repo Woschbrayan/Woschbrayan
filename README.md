@@ -4,7 +4,7 @@
 
 Based in Curitiba, Brazil · Open to international remote opportunities
 
-I build software for business operations, with a backend-oriented approach to full-stack development. My experience spans web and mobile applications, REST APIs, SaaS products, workflow automation, third-party integrations and AI-powered solutions.
+I build software for business operations, with a backend-oriented approach to full-stack development. My experience spans web and mobile applications, REST APIs, SaaS products, workflow automation, third-party integrations, digital advertising analytics and AI-powered solutions.
 
 ## Engineering focus
 
@@ -14,10 +14,18 @@ I build software for business operations, with a backend-oriented approach to fu
 | Frontend | React, JavaScript, TypeScript, Vue.js |
 | Mobile | React Native, Expo |
 | Data | MySQL, PostgreSQL, Redis, Prisma |
-| Integrations | Meta Graph API, WhatsApp Business Platform, AI APIs |
+| Integrations | Meta Graph API, Meta Marketing API (Ads), Instagram APIs, WhatsApp Business Platform, AI APIs |
 | Delivery | Git, Docker, GitHub Actions, automated testing |
 
 I enjoy translating business requirements into maintainable software, working with modular architectures, authentication and authorization, asynchronous processing and reliable integrations.
+
+## Professional project experience
+
+- **WhatsApp automation SaaS:** business messaging workflows and integrations with the official WhatsApp Business Platform.
+- **Advertising analytics dashboard:** Meta Ads reporting and dashboard development using Meta's official APIs.
+- **Instagram content management:** tools for managing Instagram posts, integrated with official Meta and WhatsApp services.
+
+These are descriptions of professional project work; proprietary code, account data, credentials and client information are not shared.
 
 ## Selected public projects
 
