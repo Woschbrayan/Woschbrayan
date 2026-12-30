@@ -2,7 +2,7 @@
 
 **Full Stack Software Engineer | Backend, SaaS & API Integrations**
 
-Based in Curitiba, Brazil · Open to international remote opportunities
+Based in Curitiba, Brazil (UTC−3) · Open to international remote opportunities
 
 I build software for business operations, with a backend-oriented approach to full-stack development. My experience spans web and mobile applications, REST APIs, SaaS products, workflow automation, third-party integrations, digital advertising analytics and AI-powered solutions.
 
@@ -31,9 +31,9 @@ These are descriptions of professional project work; proprietary code, account d
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Wosch Software website](https://github.com/Woschbrayan/WoschSoftware_Site) | Responsive corporate website using HTML, CSS and JavaScript |
-| [First portfolio (Laravel)](https://github.com/Woschbrayan/FirstPortifolio) | Early Laravel project with Blade views, route organization and Vite |
-| [Tic-tac-toe](https://github.com/Woschbrayan/JogoDaVelha) | Small JavaScript exercise with state management, DOM interactions and game logic |
+| [Wosch Software website](https://github.com/Woschbrayan/wosch-software-website) | Responsive corporate website using HTML, CSS and JavaScript |
+| [First portfolio (Laravel)](https://github.com/Woschbrayan/laravel-portfolio) | Early Laravel project with Blade views, route organization and Vite |
+| [Tic-tac-toe](https://github.com/Woschbrayan/javascript-tic-tac-toe) | Small JavaScript exercise with state management, DOM interactions and game logic |
 
 These public repositories are a selection of my learning and web-development work. Commercial and proprietary projects are not represented by their source code here; I can discuss relevant engineering experience in interviews without disclosing confidential information.
 
@@ -46,4 +46,4 @@ These public repositories are a selection of my learning and web-development wor
 
 [LinkedIn](https://www.linkedin.com/in/brayan-wosch-22533a231/) · [GitHub repositories](https://github.com/Woschbrayan?tab=repositories)
 
-Open to Full Stack, Backend and Integration Engineer opportunities.
+Target roles: Full Stack Software Engineer, Backend Engineer and API Integration Engineer · Remote work from Brazil.
