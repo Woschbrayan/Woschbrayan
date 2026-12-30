@@ -37,7 +37,6 @@ These are descriptions of professional project work; proprietary code, account d
 | [Fleet Management App](https://github.com/Woschbrayan/FleetManagementApp) | React Native with Expo and TypeScript, for fleet maintenance requests |
 | [WhatsApp Instance Dashboard](https://github.com/Woschbrayan/painel-wpp) | Laravel panel over a messaging API, with a demonstration mode and roles |
 | [Domain Manager](https://github.com/Woschbrayan/GestaoDominios) | Laravel application for domains and their renewals |
-| [Product Catalog](https://github.com/Woschbrayan/Crud) | Plain PHP without a framework, tested on SQLite and MySQL |
 | [Power Grid](https://github.com/Woschbrayan/Gerador_POO) | Python model with typed classes and full test coverage |
 
 These public repositories are a selection of my learning and web-development work. Commercial and proprietary projects are not represented by their source code here; I can discuss relevant engineering experience in interviews without disclosing confidential information.
