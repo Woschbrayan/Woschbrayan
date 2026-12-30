@@ -31,9 +31,14 @@ These are descriptions of professional project work; proprietary code, account d
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Wosch Software website](https://github.com/Woschbrayan/wosch-software-website) | Responsive corporate website using HTML, CSS and JavaScript |
-| [First portfolio (Laravel)](https://github.com/Woschbrayan/laravel-portfolio) | Early Laravel project with Blade views, route organization and Vite |
-| [Tic-tac-toe](https://github.com/Woschbrayan/javascript-tic-tac-toe) | Small JavaScript exercise with state management, DOM interactions and game logic |
+| [Inventory Manager](https://github.com/Woschbrayan/GestaoDeEstoque) | Laravel, React and TypeScript. Stock movements that stay correct under simultaneous requests |
+| [Video Library](https://github.com/Woschbrayan/fullstack-project) | Fastify, Prisma and Vue, with authentication, roles, API tests and Docker |
+| [FiscalOS](https://github.com/Woschbrayan/Contabilidade-Service) | Next.js and Python. Reads Brazilian tax files and compares their totals |
+| [Fleet Management App](https://github.com/Woschbrayan/FleetManagementApp) | React Native with Expo and TypeScript, for fleet maintenance requests |
+| [WhatsApp Instance Dashboard](https://github.com/Woschbrayan/painel-wpp) | Laravel panel over a messaging API, with a demonstration mode and roles |
+| [Domain Manager](https://github.com/Woschbrayan/GestaoDominios) | Laravel application for domains and their renewals |
+| [Product Catalog](https://github.com/Woschbrayan/Crud) | Plain PHP without a framework, tested on SQLite and MySQL |
+| [Power Grid](https://github.com/Woschbrayan/Gerador_POO) | Python model with typed classes and full test coverage |
 
 These public repositories are a selection of my learning and web-development work. Commercial and proprietary projects are not represented by their source code here; I can discuss relevant engineering experience in interviews without disclosing confidential information.
 
